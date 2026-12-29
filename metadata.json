@@ -1,0 +1,6 @@
+{
+  "name": "Mafia Nights: The Circle",
+  "description": "A realistic 3D third-person social deduction mystery set inside an enclosed luxury mansion with 12 interconnected rooms, secret passages, and solo AI or online multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
